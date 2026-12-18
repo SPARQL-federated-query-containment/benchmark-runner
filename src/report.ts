@@ -17,6 +17,9 @@ export interface Env {
   docker: string;
   specsImageId: string;
   z3: string;
+  runnerCommit: string;
+  solverCommit: string;
+  worktreeClean: boolean;
 }
 
 async function line(command: Promise<{ text(): string }>): Promise<string> {
@@ -44,6 +47,10 @@ export async function captureEnv(): Promise<Env> {
     z3: await line(
       $`docker run --rm --entrypoint z3 ${IMAGE} --version`.quiet().nothrow(),
     ),
+    runnerCommit: await line($`git rev-parse HEAD`.quiet().nothrow()),
+    solverCommit: await line($`git -C solver rev-parse HEAD`.quiet().nothrow()),
+    worktreeClean:
+      (await line($`git status --porcelain --ignore-submodules=none`.quiet().nothrow())) === "",
   };
 }
 

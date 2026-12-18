@@ -45,7 +45,7 @@ bun run bench -- --filter '025|024'                    # a subset by pair id
 
 A pair stops repeating as soon as one repetition errors, times out, runs out
 of memory, or answers wrong — the same failure will recur, and a single one
-is already enough to mark the pair against the engine. A 5s pause separates
+is already enough to mark the pair against the engine. A 1s pause separates
 repetitions otherwise, so a heavy repetition's memory has time to be freed
 before the next one is timed.
 

@@ -11,7 +11,7 @@ import type { ContainmentResult } from "solver/lib/containment_solver";
 import { mean, median } from "./stats";
 import { writeReport, type RunContext } from "./report";
 
-const SETTLE_DELAY_MS = 5000;
+const SETTLE_DELAY_MS = 1000;
 const TIMEOUT_SETTLE_DELAY_MS = 500;
 
 export type Outcome =

@@ -24,7 +24,7 @@
         "@traqula/generator-sparql-1-1": "^1.2.0",
         "@traqula/parser-sparql-1-1": "^1.2.0",
         "commander": "^15.0.0",
-        "result-interface": "^2.3.3",
+        "result-interface": "^2.5.0",
       },
       "devDependencies": {
         "@eslint/js": "^10.0.1",
@@ -267,5 +267,11 @@
     "@typescript-eslint/eslint-plugin/ignore": ["ignore@7.0.8", "", {}, "sha512-YYNsSlXBjMk92SKnkwvB5LOVSa6OznlFUGcsvrFgNJbJCd0M1XKeFVRc8ZByeCqz32FivYNHJVooLmdqrmvp/Q=="],
 
     "qified/hookified": ["hookified@2.2.0", "", {}, "sha512-p/LgFzRN5FeoD3DLS6bkUapeye6E4SI6yJs6KetENd18S+FBthqYq2amJUWpt5z0EQwwHemidjY5OqJGEKm5uA=="],
+
+    "solver/@types/bun": ["@types/bun@1.4.5", "", { "dependencies": { "bun-types": "1.4.5" } }, "sha512-DpgwNI9z0L1S0gtb45QLCWgwCUcMLnsHYMJHQvpNj7erGiCGBvpggltAIeARrtobNMKMuy0UP7i56tKKgwFs/Q=="],
+
+    "solver/result-interface": ["result-interface@2.5.0", "", { "peerDependencies": { "@jest/globals": "*", "chai": "*", "vitest": "*" }, "optionalPeers": ["@jest/globals", "chai", "vitest"] }, "sha512-NYkxK1fB4I81QhTI0GrdfsEF6CRUDMHhVPjnoyzCMADsitwtlWV9R7S74aT5+uMjWUYnPrm4JgWNeFAu4VwiXg=="],
+
+    "solver/@types/bun/bun-types": ["bun-types@1.4.5", "", { "dependencies": { "@types/node": "*", "undici-types": "*" } }, "sha512-ECHn+9dhL3wv0G6u0+7dQvrnaimXiRDxxerYBmhTaLyJEEuvTPWk2Fye3XIf5Y++JIIiHKfQw4Z7V5D8KuiXbg=="],
   }
 }
